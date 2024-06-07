@@ -1,0 +1,22 @@
+Our frontend has to somehow communicate with our backend. The easiest and most fitting way to implement a reliable route for communication was through the utilization of REST.
+
+In the following table, each REST-Endpoint of our backend will be listed together with a small description.
+| Endpoint Name | URL                | Action | Description                              | Parameters | Sample Request Body                                                                                                         |
+|---------------|--------------------|--------|------------------------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------|
+| User Profile  | ./userProfile      | GET    | Returns a list of all user profiles      | -          | -                                                                                                                           |
+| User Profile  | ./userProfile      | PUT    | Update a userProfile in the database     | -          | {   "id": 1,   "userName": "MaxMustermann",   "gender": 1,   "age": 25,   "weight": 75000,   "levelOfPhysicalActivity": 2 } |
+| User Profile  | ./userProfile      | POST   | Adds a userProfile to the database       | -          | {   "id": 1,   "userName": "MaxMustermann",   "gender": 1,   "age": 25,   "weight": 75000,   "levelOfPhysicalActivity": 2 } |
+| User Profile  | ./userProfile/{id} | GET    | Returns a userProfile with a specific ID | id (int64) | -                                                                                                                           |
+| User Profile  | ./userProfile/{id} | DELETE | Deletes a userProfile with a specific ID | id (int64) | -                                                                                                                           |
+| Grocery Item  | ./groceryItem      | GET    | Returns a list of all grocery items      | -          | -                                                                                                                           |
+| Grocery Item  | ./groceryItem      | PUT    | Update a groceryItem in the database     | -          | {   "id": 1,   "name": "Reis",   "calories": 100,   "weight": 250 }                                                         |
+| Grocery Item  | ./groceryItem      | POST   | Adds a groceryItem to the database       | -          | {   "id": 1,   "name": "Reis",   "calories": 100,   "weight": 250 }                                                         |
+| Grocery Item  | ./groceryItem/{id} | GET    | Returns a groceryItem with a specific ID | id (int64) | -                                                                                                                           |
+| Grocery Item  | ./groceryItem/{id} | DELETE | Deletes a groceryItem with a specific ID | id (int64) | -                                                                                                                           |
+| Meal          | ./meal             | GET    | Returns a list of all meals              | -          | -                                                                                                                           |
+| Meal          | ./meal             | PUT    | Update a meal in the database            | -          | {   "id": 1,   "mealName": "Pizza", }                                                                                       |
+| Meal          | ./meal             | POST   | Adds a meal to the database              | -          | {   "id": 1,   "mealName": "Pizza", }                                                                                       |
+| Meal          | ./meal/{id}        | GET    | Returns a meal with a specific ID        | id (int64) | -                                                                                                                           |
+| Meal          | ./meal/{id}        | DELETE | Deletes a meal with a specific ID        | id (int64) | -                                                                                                                           |
+
+_This may be changed in the future._
